@@ -1,0 +1,27 @@
+{
+  "name": "デンワキロク｜保護者への電話の記録（日時・内容・対応）",
+  "short_name": "デンワキロク",
+  "description": "記録：日時（自動）、生徒（名簿から）、かけた／受けた、相手（父・母・祖父母・本人・その他）、用件（欠席の確認・けが・体調の報告・生活のこと・学習・友人関係・相談・苦情・行事・連絡・その他）、話したこと、約束したこと（だれが・いつまでに）、次",
+  "id": "/denwa-kiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
